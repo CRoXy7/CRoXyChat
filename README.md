@@ -1,4 +1,4 @@
-# CrOxyChat - Qt聊天客户端
+# CRoXyChat - Qt聊天客户端
 
 ## 技术选型
 - Qt 6.x + C++17
